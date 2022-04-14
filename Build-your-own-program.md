@@ -23,7 +23,7 @@ There are many choices but a couple graphical ones are suggested below.
 - [Kate](https://kate-editor.org/) - Step to install can be found on the page
 
 ### Git The base project!
-I have created a **base project** to fork from if you would like to contribute a face to the KZP home page [read here](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/submit_project).
+I have created a **base project** to fork from if you would like to contribute a face to the KZP home page [read here](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Contribute-your-project!).
 The base project can be found at https://github.com/ProtozeFOSS/KZPBase
 
 **Use git to either fork/clone the project or select download zip**
