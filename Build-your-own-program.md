@@ -29,6 +29,7 @@ The base project can be found at https://github.com/ProtozeFOSS/KZPBase
 **Use git to either fork/clone the project or select download zip**
 
 ![image](https://user-images.githubusercontent.com/2994631/163317879-3f0572a2-690e-463b-b2e0-5273f8a7ad41.png)
+You can **install** the base project (directory) or your own program by placing it in the [**AppData** location](https://doc.qt.io/qt-5/qstandardpaths.html). This is the same directory that "Set Qml" opens to in KZP.
 
 ## Load the base project in Qt Creator and in Kraken Z Playground
 ### In Qt Creator use the [File->Open File or Project] menu item to open the "project.pro" in the KZPBase project directory
@@ -39,5 +40,6 @@ Now we are loaded and running the base project. **If you have had trouble**, rer
 ![image](https://user-images.githubusercontent.com/2994631/163320771-db004740-37ee-4382-935b-28f5af47fbfb.png)
 
 # Begin the tutorial section
-Time to build our masterpiece! Let pick something with some meat but small enough to attempt in a tutorial.
-
+During the reading of this tutorial you may want to reference the [documentation](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/KZP-Reference-Items) on the objects exposed from C++. 
+Time to build our masterpiece! Lets pick something with some meat but small enough to attempt in a tutorial.
+I
