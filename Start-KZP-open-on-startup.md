@@ -3,7 +3,7 @@ Usually a toggle is found in the application and the user can even choose to sta
 
 ## Instructions on Windows
 
-### Use with CAM (skip to [here](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/_new#setup-kzp-open-on-windows-startup) - if you don't want to run CAM for other devices)
+### Use with CAM (skip to [here](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Start-KZP-open-on-startup#setup-kzp-open-on-windows-startup) - if you don't want to run CAM for other devices)
 
 
 
