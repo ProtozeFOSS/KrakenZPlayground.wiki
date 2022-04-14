@@ -5,15 +5,18 @@
 ### [Qml](https://doc.qt.io/qt-5/qtqml-index.html) is the language used to build programs ran inside of KZP. 
 There are very technical and specific things to learn and about Qml to become a master. You won't find that here. Instead this guide will help you get started building and help you learn along the way.
 
-## Step **1** Tools:
+
+## Its dangerous to go alone, get yourself some tools:
 **Tools are very important**. However you have a choice in what tools you use.
+
+![image](https://user-images.githubusercontent.com/2994631/163325461-41ec2219-d8a8-435a-a00d-6cd0cd29d76f.png)
 
 At the minimum you need access to a web browser and a Windows or Linux PC with a few pieces of software.
 
 Get yourself something to write code with. Sure you can use notepad or vim, or whatever you want. But you have to use something!
 ### Code Editor
-There are many choices but a few good graphical ones are below.
-**The follow example images will be using Qt Creator** 
+There are many choices but a couple graphical ones are suggested below.
+**The following example images will be using Qt Creator** 
 - [Qt Creator](https://download.qt.io/official_releases/qtcreator/7.0/7.0.0/) download the appropriate file for your OS, run and install. (.exe or .run)
 - [Visual Studio Code](https://code.visualstudio.com/) - Step to install can be found on the page
 - [Notepad++](https://notepad-plus-plus.org/downloads/) - Step to install can be found on the page
@@ -24,6 +27,7 @@ I have created a **base project** to fork from if you would like to contribute a
 The base project can be found at https://github.com/ProtozeFOSS/KZPBase
 
 **Use git to either fork/clone the project or select download zip**
+
 ![image](https://user-images.githubusercontent.com/2994631/163317879-3f0572a2-690e-463b-b2e0-5273f8a7ad41.png)
 
 ## Load the base project in Qt Creator and in Kraken Z Playground
@@ -35,3 +39,5 @@ Now we are loaded and running the base project. **If you have had trouble**, rer
 ![image](https://user-images.githubusercontent.com/2994631/163320771-db004740-37ee-4382-935b-28f5af47fbfb.png)
 
 # Begin the tutorial section
+Time to build our masterpiece! Let pick something with some meat but small enough to attempt in a tutorial.
+
