@@ -11,5 +11,5 @@
        -  use [screen2gif](https://www.screentogif.com/) or other tools to capture and limit the visible are to just the preview window in KZP.
     - A short explanation (one or two sentences).
 
-[See existing format](https://github.com/ProtozeFOSS/KrakenZPlayground/edit/main/README.md#cool-community-projects)
+[See existing format](https://github.com/ProtozeFOSS/KrakenZPlayground#cool-community-projects)
 
