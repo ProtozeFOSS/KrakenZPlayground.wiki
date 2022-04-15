@@ -46,3 +46,5 @@ Time to build our masterpiece! Lets pick something with some meat but small enou
 This tutorial will be using the clock example (embedded KZP clock example) to showcase the power of Qml.
 If you have not, head over to the [installing examples guide](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Installing-Examples) and follow it to at least install the Clock example used in this tutorial.
 
+
+**This road is long but you are getting to the best part... its just not written yet (sorry)**
