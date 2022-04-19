@@ -39,12 +39,15 @@ Now we are loaded and running the base project. **If you have had trouble**, rer
 
 ![image](https://user-images.githubusercontent.com/2994631/163320771-db004740-37ee-4382-935b-28f5af47fbfb.png)
 
-# Begin the tutorial section
+# Final message before you begin
 During the reading of this tutorial you may want to reference the [documentation](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/KZP-Reference-Items) on the objects exposed from C++. 
 Time to build our masterpiece! Lets pick something with some meat but small enough to attempt in a tutorial.
 
-This tutorial will be using the clock example (embedded KZP clock example) to showcase the power of Qml.
-If you have not, head over to the [installing examples guide](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Installing-Examples) and follow it to at least install the Clock example used in this tutorial.
+## This tutorial will be using the clock example (embedded clock example) to showcase the power of Qml.
+If you have not, head over to the [installing examples guide](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Installing-Examples) and follow it to at least install the **Clock** example used in this tutorial.
 
 
-**This road is long but you are getting to the best part... its just not written yet (sorry)**
+**This road is long but you are getting to the best part...**
+
+[![button_begin-your-quest](https://user-images.githubusercontent.com/2994631/164062354-7e3ba575-7b85-4516-bdfd-3f05262138f1.png)](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Tutorial-Quest-%231)
+
