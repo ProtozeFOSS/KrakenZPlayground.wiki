@@ -49,5 +49,5 @@ If you have not, head over to the [installing examples guide](https://github.com
 
 **This road is long but you are getting to the best part...**
 
-[![button_begin-your-quest](https://user-images.githubusercontent.com/2994631/164062354-7e3ba575-7b85-4516-bdfd-3f05262138f1.png)](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Tutorial-Quest-%231)
+[![button_begin-your-quest](https://user-images.githubusercontent.com/2994631/164062354-7e3ba575-7b85-4516-bdfd-3f05262138f1.png)](https://github.com/Tpimp/KZPTutorial/wiki/Tutorial-Quest-%231)
 
