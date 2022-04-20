@@ -8,7 +8,7 @@
 * Submit a Pull request with your changes to the KZP README.md in the root directory to match the existing style
     - Title and link to project github repo
     - a gif of the project. 
-       -  use [screen2gif](https://www.screentogif.com/) or other tools to capture and limit the visible are to just the preview window in KZP.
+       -  use [screen2gif](https://www.screentogif.com/) or other tools to capture and limit the visible area to just the preview window in KZP.
     - A short explanation (one or two sentences).
 
 [See existing format](https://github.com/ProtozeFOSS/KrakenZPlayground#cool-community-projects)
