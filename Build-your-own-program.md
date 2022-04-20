@@ -29,6 +29,7 @@ The base project can be found at https://github.com/ProtozeFOSS/KZPBase
 **Use git to either fork/clone the project or select download zip**
 
 ![image](https://user-images.githubusercontent.com/2994631/163317879-3f0572a2-690e-463b-b2e0-5273f8a7ad41.png)
+
 You can **install** the base project (directory) or your own program by placing it in the [**AppData** location](https://doc.qt.io/qt-5/qstandardpaths.html). This is the same directory that "Set Qml" opens to in KZP.
 
 ## Load the base project in Qt Creator and in Kraken Z Playground
@@ -41,13 +42,9 @@ Now we are loaded and running the base project. **If you have had trouble**, rer
 
 # Final message before you begin
 During the reading of this tutorial you may want to reference the [documentation](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/KZP-Reference-Items) on the objects exposed from C++. 
-Time to build our masterpiece! Lets pick something with some meat but small enough to attempt in a tutorial.
 
-## This tutorial will be using the clock example (embedded clock example) to showcase the power of Qml.
-If you have not, head over to the [installing examples guide](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Installing-Examples) and follow it to at least install the **Clock** example used in this tutorial.
-
-
-**This road is long but you are getting to the best part...**
+## This tutorial will be using the clock example from KZP to showcase the power of Qml.
+If you have not, head over to the [installing examples guide](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Installing-Examples) and follow it to install the **Clock** example used in this tutorial.
 
 [![button_begin-your-quest](https://user-images.githubusercontent.com/2994631/164062354-7e3ba575-7b85-4516-bdfd-3f05262138f1.png)](https://github.com/Tpimp/KZPTutorial/wiki/Tutorial-Quest-%231)
 
