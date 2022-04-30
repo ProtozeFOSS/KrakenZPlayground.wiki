@@ -51,29 +51,29 @@ The protocol is described below in a pseudo code. ```LCD_CTRL``` is the control 
 
 // The process of selecting the bucket virtually, then deleting it  might not be necessary but we are still learning about the dance
 
-LCD_CTRL.sendQueryBucket(TARGET_BUCKET); // sets the "current" (virtual) index to the TARGET_BUCKET.
+LCD_CTRL.sendQueryBucket(TARGET_BUCKET); // 1. sets the "current" (virtual) index to the TARGET_BUCKET.
 // Wait for response (about 10 milliseconds)
-LCD_CTRL.sendDeleteBucket(TARGET_BUCKET); // notifies to delete the data reference currently at the bucket (nulls the bucket).
+LCD_CTRL.sendDeleteBucket(TARGET_BUCKET); // 2. notifies to delete the data reference currently at the bucket (nulls the bucket).
 // Wait for response (about 10 milliseconds)
 
 // Work is still needed to understand this step, but below is my current understanding.
 // END_BUCKET notifies how many buckets the image will take up (0, 1) for our needs
 // MEMORY_START_ADDR is the physical offset of the bucket data
 // MEMORY_SLOT_COUNT refers to how many 16-bit memory addresses will the image assume
-LCD_CTRL.sendSetupBucket(TARGET_BUCKET, END_BUCKET, MEMORY_START_ADDR, MEMORY_SLOT_COUNT); // Prepare the target bucket to hold our image.
+LCD_CTRL.sendSetupBucket(TARGET_BUCKET, END_BUCKET, MEMORY_START_ADDR, MEMORY_SLOT_COUNT); // 3. Prepare the target bucket to hold our image.
 // Wait for response (about 10 milliseconds)
 
-LCD_CTRL.sendWriteStart(TARGET_BUCKET); // notify the device to prepare for a new image on the bulk data path
+LCD_CTRL.sendWriteStart(TARGET_BUCKET); // 4. notify the device to prepare for a new image on the bulk data path
 // Wait for response (about 10 milliseconds)
 
 // WRITE_MODE notifies the device to use index mode or asset ID mode (needs more research)
-LCD_DATA.sendBulkDataInfo(WRITE_MODE, BYTE_COUNT); // BYTE_COUNT is the number of bytes to expected in the image (409,600)
+LCD_DATA.sendBulkDataInfo(WRITE_MODE, BYTE_COUNT); // 5. BYTE_COUNT is the number of bytes to expected in the image (409,600)
 // Wait for response (about 10 milliseconds)
 
 // It is important that no messages are sent to the control interface or the bulk interface, so we write the data synchronously.
-LCD_DATA.writeDataSynchronous(IMAGE_DATA, BYTE_COUNT); // will generate the 800 transfers sequentially
+LCD_DATA.writeDataSynchronous(IMAGE_DATA, BYTE_COUNT); // 6. will generate the 800 transfers sequentially
 
-LCD_CTRL.sendWriteFinish(TARGET_BUCKET); // notify the device the image is sent and the software is finished writing
+LCD_CTRL.sendWriteFinish(TARGET_BUCKET); // 7. notify the device the image is sent and the software is finished writing
 // Wait for response (about 10 milliseconds)
 
 // Optionally
